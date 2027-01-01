@@ -1,0 +1,6 @@
+Timestamp,Pixel_Count,Max_Brightness,Image_Filename,Width,Height,Particle_Type,Probability
+2027-01-01 01:42:52.651711,10,255,worms_1798747072.png,5,4,worms,67.0%
+2027-01-01 01:50:30.493685,6,255,worms_1798747530.png,3,3,worms,38.5%
+2027-01-01 02:05:50.075571,4,215,dots_1798748450.png,3,2,dots,82.7%
+2027-01-01 02:37:31.802694,6,237,worms_1798750351.png,3,3,worms,31.1%
+2027-01-01 05:02:08.734843,16,255,worms_1798759028.png,2,15,worms,99.9%
